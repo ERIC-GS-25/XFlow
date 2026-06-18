@@ -1,0 +1,29 @@
+{
+    "schema": "sales",
+    "extension": "csv",
+    "detected_schema": "sales",
+    "confidence": 100,
+    "metrics": {
+        "Total Records": 1010,
+        "Valid Records": 943,
+        "Invalid Records": 67,
+        "Warnings Only Records": 20,
+        "Validation Events": 128,
+        "Data Quality Score": 93
+    },
+    "error_summary": {
+        "CRITICAL: invoice_id - Duplicate Value": 20,
+        "CRITICAL: price - Duplicate Value": 38,
+        "CRITICAL: revenue - Duplicate Value": 20,
+        "ERROR: date - Invalid Date": 30,
+        "WARNING: quantity - Missing Value": 20
+    },
+    "roles": {
+        "invoice_id": "UNIQUE_KEY",
+        "date": "DATE",
+        "product": "GENERIC",
+        "quantity": "GENERIC",
+        "price": "UNIQUE_KEY",
+        "revenue": "UNIQUE_KEY"
+    }
+}

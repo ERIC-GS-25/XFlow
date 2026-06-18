@@ -1,0 +1,1011 @@
+customer_id,full_name,email,phone,city,signup_date
+CUST-00630,User 629,user629@example.com,5211749657,New York,2026-05-11
+CUST-00789,User 788,user788@example.com,92721357,Mumbai,2025-12-06
+CUST-00685,User 684,user684@example.com,9045522294,Singapore,2026-05-31
+CUST-00517,User 516,user516@example.com,5650805049,London,2025-11-27
+CUST-00530,User 529,user529@example.com,9603028165,Singapore,2026-04-29
+CUST-00658,User 657,user657@example.com,5142088811,Singapore,2025-09-20
+CUST-00553,User 552,user552@example.com,3775560441,London,2025-06-28
+CUST-00532,User 531,user531@example.com,20897734,Mumbai,2026-06-09
+CUST-00322,User 321,user321@example.com,8277394664,New York,2025-08-25
+CUST-00071,User 70,user70@example.com,6542168785,Singapore,2025-12-05
+CUST-00838,User 837,user837@example.com,35011336,New York,2026-04-21
+CUST-00454,User 453,user453@example.com,8429386960,New York,2026-03-05
+CUST-00997,User 996,user996@example.com,9567918783,London,2026-05-02
+CUST-00669,User 668,user668@example.com,2192314043,Sydney,2026-01-31
+CUST-00248,User 247,user247@example.com,6281365497,Singapore,2025-12-15
+CUST-00614,User 613,user613@example.com,1820019714,Sydney,2025-09-05
+CUST-00845,User 844,user844@example.com,5054107233,New York,2025-10-24
+CUST-00705,User 704,user704@example.com,1981872559,Sydney,2025-06-27
+CUST-00299,User 298,user298@example.com,1092266461,London,2026-02-02
+CUST-00102,User 101,user101@example.com,9999999999,Mumbai,2025-07-21
+CUST-00903,User 902,user902@example.com,8642108680,London,2025-10-12
+CUST-00920,User 919,user919@example.com,3880924695,Singapore,2025-10-16
+CUST-00214,User 213,user213@example.com,7285668433,Mumbai,2026-06-02
+CUST-00238,User 237,user237@example.com,3779071158,Sydney,2026-04-20
+CUST-00596,User 595,user595@example.com,31559061,Mumbai,2025-12-30
+CUST-00282,User 281,user281@example.com,0000000000,Sydney,2025-10-18
+CUST-00871,User 870,user870@example.com,95816715,New York,2026-02-20
+CUST-00287,User 286,user286@example.com,35009917,London,2025-09-16
+CUST-00923,User 922,user922@example.com,3174025528,New York,2026-04-04
+CUST-00888,User 887,user887@example.com,48314552,Mumbai,2025-10-01
+CUST-00465,User 464,user464@example.com,5904057693,Singapore,2026-01-04
+CUST-00797,User 796,user796@example.com,9971783771,Mumbai,2025-10-08
+CUST-00097,User 96,user96@example.com,1928398139,Sydney,2025-08-26
+CUST-00245,User 244,user244@example.com,88068993,Mumbai,2026-02-22
+CUST-00890,User 889,user889@example.com,8470930493,Sydney,2026-01-12
+CUST-00077,User 76,user76@example.com,4441500228,New York,32-01-2025
+CUST-00902,User 901,user901@example.com,3915431097,Sydney,2025-12-07
+CUST-00210,User 209,user209@example.com,8404631220,New York,2026-05-26
+CUST-00260,User 259,user259@example.com,8006891933,New York,32-01-2025
+CUST-00159,User 158,user158@example.com,96325066,Sydney,2026-03-01
+CUST-00740,User 739,user739@example.com,9941189221,New York,2026-01-11
+CUST-00433,User 432,user432@example.com,3765635505,Singapore,2026-05-07
+CUST-00332,User 331,user331@example.com,24339792,Mumbai,2026-04-18
+CUST-00957,User 956,user956@example.com,6977285115,Sydney,2025-08-30
+CUST-00315,User 314,user314@example.com,9999999999,Singapore,2026-05-27
+CUST-00295,User 294,user294@example.com,7864007013,Sydney,2025-07-24
+CUST-00383,User 382,user382@example.com,1913269911,Sydney,2026-05-10
+CUST-00389,User 388,user388@example.com,7024573754,New York,2025-08-15
+CUST-00576,User 575,user575@example.com,27236532,Mumbai,2026-03-03
+CUST-00880,,user879@example.com,9999999999,New York,2025-09-08
+CUST-00443,User 442,user442@example.com,8204286185,Sydney,2025-09-02
+CUST-00722,User 721,user721@example.com,9208127292,New York,2026-01-01
+CUST-00060,User 59,user59@example.com,8565483469,New York,2026-02-10
+CUST-00679,User 678,user678@example.com,2767611963,Singapore,2026-04-07
+CUST-00371,,user@@domain.com,7104754213,Mumbai,2025-12-06
+CUST-00483,User 482,user482@example.com,3283462445,London,2026-05-06
+CUST-00382,User 381,user381@example.com,20872243,London,2025-07-13
+CUST-00055,User 54,user54@example.com,7182324872,London,2025-07-08
+CUST-00024,User 23,user@@domain.com,43565102,London,2026-04-11
+CUST-00031,User 30,user30@example.com,4122824289,Singapore,2026-04-25
+CUST-00881,User 880,user880@example.com,1997669907,London,2025-08-12
+CUST-00431,User 430,user430@example.com,0000000000,London,2025-09-14
+CUST-00011,User 10,user10@example.com,48630497,London,2025-09-08
+CUST-00657,User 656,user656@example.com,3443662623,Mumbai,2025-10-28
+CUST-00814,User 813,user813@example.com,46185674,Mumbai,2025-07-22
+CUST-00484,User 483,user483@example.com,9200978101,Sydney,2026-03-24
+CUST-00544,User 543,user543@example.com,2172791481,Sydney,2025-12-18
+CUST-00200,User 199,user199@example.com,2658013045,London,2026-03-08
+CUST-00502,User 501,user501@example.com,5450267162,Mumbai,2026-06-18
+CUST-00941,User 940,user@@domain.com,78631369,Singapore,2026-04-11
+CUST-00108,User 107,user107@example.com,6897258139,New York,2026-02-15
+CUST-00219,User 218,user218@example.com,6098222934,Singapore,2025-12-26
+CUST-00926,User 925,user925@example.com,2958708272,Mumbai,2026-05-04
+CUST-00175,User 174,user174@example.com,6918927244,New York,2026-04-11
+CUST-00724,User 723,user723@example.com,7271148934,Sydney,2026-02-22
+CUST-00882,,user881@example.com,3404456020,New York,2026-04-29
+CUST-00934,User 933,user933@example.com,8867013420,London,2025-09-27
+CUST-00395,User 394,user394@example.com,2246710507,New York,32-01-2025
+CUST-00040,User 39,user39@example.com,6022580640,Mumbai,2026-06-06
+CUST-00834,User 833,user833@example.com,03331030,Sydney,2025-08-30
+CUST-00774,User 773,user773@example.com,5270261281,London,2026-01-14
+CUST-00352,User 351,user351@example.com,0503817624,Sydney,2025-06-24
+CUST-00067,User 66,user66@example.com,7076338164,Sydney,2025-06-21
+CUST-00278,User 277,user277@example.com,4462267488,Sydney,2025-09-07
+CUST-00068,User 67,user67@example.com,0615976565,London,2025-10-02
+CUST-00911,User 910,user910@example.com,9999999999,London,2026-04-28
+CUST-00440,User 439,user439@example.com,55116346,Mumbai,2026-01-19
+CUST-00737,,user736@example.com,80036658,Singapore,2026-05-01
+CUST-00297,User 296,user296@example.com,1292957907,Mumbai,2025-08-12
+CUST-00621,User 620,user620@example.com,7699020064,New York,2025-10-31
+CUST-00491,User 490,user490@example.com,7978215597,Mumbai,2025-08-15
+CUST-00820,User 819,user819@example.com,0000000000,London,2025-09-26
+CUST-00559,User 558,user558@example.com,9287016164,Singapore,2026-02-17
+CUST-00425,User 424,user424@example.com,1147494062,Sydney,2026-01-09
+CUST-00925,User 924,user924@example.com,4613127574,Sydney,2026-01-06
+CUST-00313,User 312,user312@example.com,6238144207,New York,2025-07-05
+CUST-00185,User 184,user184@example.com,4748356516,Mumbai,2026-04-10
+CUST-00333,User 332,user332@example.com,4603722609,London,2025-12-19
+CUST-00089,User 88,user88@example.com,9047238871,Singapore,2025-12-07
+CUST-00064,User 63,user63@example.com,1234567,Sydney,2026-05-25
+CUST-00835,User 834,user834@example.com,8218771590,New York,2025-12-20
+CUST-00577,User 576,user576@example.com,97036474,Singapore,2025-10-17
+CUST-00216,User 215,user215@example.com,64613027,New York,2025-07-13
+CUST-00616,User 615,user615@example.com,6723560710,Sydney,2025-06-29
+CUST-00514,User 513,user513@example.com,9139569214,Singapore,2025-11-12
+CUST-00291,User 290,user290@example.com,4747532048,London,2026-04-30
+CUST-00378,User 377,user377@example.com,4524048997,Sydney,2026-03-15
+CUST-00892,User 891,user@@domain.com,67894775,London,2025-06-20
+CUST-00970,User 969,user969@example.com,7655885665,Mumbai,2025-10-05
+CUST-00947,User 946,user946@example.com,12345,Sydney,2025-11-22
+CUST-00787,User 786,user786@example.com,5442951034,Singapore,2025-07-06
+CUST-00426,User 425,user425@example.com,19909672,Sydney,2025-07-20
+CUST-00697,User 696,user696@example.com,6285295620,London,2025-07-11
+CUST-00996,User 995,user995@example.com,26521213,London,2026-03-18
+CUST-00310,User 309,user309@example.com,1295998169,Sydney,2026-05-04
+CUST-00087,User 86,user86@example.com,2482198931,Sydney,2026-04-17
+CUST-00732,User 731,user@@domain.com,3656620784,London,2025-08-08
+CUST-00756,User 755,user755@example.com,77758458,New York,2026-01-15
+CUST-00311,User 310,user310@example.com,1229368080,Singapore,2026-06-14
+CUST-00539,User 538,user538@example.com,87998735,Sydney,2026-04-14
+CUST-00137,User 136,user136@example.com,9999999999,New York,2026-05-01
+CUST-00959,User 958,user958@example.com,6209477541,Singapore,2025-11-08
+CUST-01000,User 999,user999@example.com,47678894,London,32-01-2025
+CUST-00729,User 728,user728@example.com,4181120596,Mumbai,2025-08-01
+CUST-00262,User 261,user261@example.com,9999999999,Mumbai,32-01-2025
+CUST-00548,User 547,user547@example.com,0000000000,Sydney,2025-10-23
+CUST-00169,User 168,user168@example.com,00652619,Mumbai,2026-06-13
+CUST-00791,User 790,user790@example.com,5092219876,Sydney,2025-10-13
+CUST-00449,User 448,user448@example.com,5993385639,Sydney,2026-03-04
+CUST-00140,User 139,user139@example.com,0304870046,Sydney,2025-10-31
+CUST-00686,User 685,user685@example.com,6183437682,London,2025-12-15
+CUST-00667,User 666,user666@example.com,4803931549,Singapore,2025-12-10
+CUST-00858,User 857,user857@example.com,7010915378,London,2025-07-13
+CUST-00519,User 518,user518@example.com,9438783621,New York,2025-09-09
+CUST-00725,User 724,user724@example.com,39329045,Mumbai,2026-02-05
+CUST-00534,User 533,user@@domain.com,7933843578,London,2025-10-09
+CUST-00056,User 55,user55@example.com,3812589976,Mumbai,2026-03-10
+CUST-00121,User 120,user120@example.com,18979120,Sydney,2026-02-06
+CUST-00531,User 530,user530@example.com,9999999999,Sydney,2025-11-19
+CUST-00026,User 25,user25@example.com,0467473223,Singapore,2025-12-31
+CUST-00073,User 72,user72@example.com,6331692481,Sydney,2025-10-17
+CUST-00045,User 44,user44@example.com,63473489,London,2025-10-05
+CUST-00250,User 249,user249@example.com,12345,London,2026-04-16
+CUST-00405,User 404,user404@example.com,17438106,New York,2025-09-28
+CUST-00848,User 847,user847@example.com,7613261868,Mumbai,2025-08-22
+CUST-00704,User 703,user703@example.com,8600287133,Mumbai,2026-01-22
+CUST-00919,User 918,user918@example.com,9999999999,London,2026-03-12
+CUST-00199,User 198,user198@example.com,4313850092,Singapore,2025-07-22
+CUST-00543,User 542,user542@example.com,8969137697,London,2025-11-19
+CUST-00356,User 355,user355@example.com,77648289,London,2025-08-28
+CUST-00324,User 323,user323@example.com,3804881722,Sydney,2026-01-20
+CUST-00650,User 649,user649@example.com,12345,Singapore,2026-02-19
+CUST-00917,User 916,user916@example.com,3953373295,Mumbai,2025-10-05
+CUST-00236,User 235,user235@example.com,7881312204,Sydney,2026-06-10
+CUST-00581,User 580,user580@example.com,8998856776,Mumbai,2026-06-01
+CUST-00950,User 949,user@@domain.com,11996745,Singapore,2026-03-12
+CUST-00944,User 943,user943@example.com,2673085295,Sydney,2025-10-11
+CUST-00908,User 907,user907@example.com,26631928,Mumbai,2026-03-30
+CUST-00300,User 299,user299@example.com,4493763322,London,2025-07-09
+CUST-00061,User 60,user60@example.com,1234567,Singapore,2025-10-18
+CUST-00328,User 327,user327@example.com,6925623441,New York,2026-01-12
+CUST-00932,User 931,user931@example.com,9952823211,New York,2025-07-22
+CUST-00602,User 601,user601@example.com,1234567,Mumbai,2026-03-21
+CUST-00448,User 447,user447@example.com,5992782177,New York,32-01-2025
+CUST-00830,User 829,user829@example.com,21948911,Mumbai,2026-04-20
+CUST-00651,User 650,user650@example.com,1129041974,Sydney,2025-12-23
+CUST-00599,User 598,user598@example.com,3677568166,Sydney,2026-05-28
+CUST-00545,User 544,user544@example.com,0720885734,Sydney,32-01-2025
+CUST-00785,User 784,user784@example.com,03542283,New York,2025-09-30
+CUST-00306,User 305,user305@example.com,5421970460,London,2026-02-06
+CUST-00319,User 318,user318@example.com,9009951577,Singapore,2025-09-01
+CUST-00761,User 760,user760@example.com,2721105510,Singapore,2025-07-01
+CUST-00495,User 494,user494@example.com,7336443976,New York,2026-02-07
+CUST-00266,User 265,user265@example.com,7760631103,Mumbai,2025-08-01
+CUST-00111,User 110,user110@example.com,5738543587,London,2026-06-05
+CUST-00694,User 693,user693@example.com,8939345975,Singapore,2026-02-16
+CUST-00945,User 944,user944@example.com,8002416790,Mumbai,2025-09-04
+CUST-00528,User 527,user527@example.com,3524971821,Mumbai,2026-04-19
+CUST-00257,User 256,user256@example.com,9999999999,London,2025-12-25
+CUST-00261,User 260,user260@example.com,7461761959,Mumbai,32-01-2025
+CUST-00635,User 634,user634@example.com,82810248,Sydney,2025-11-20
+CUST-00824,User 823,user823@example.com,1805708583,Sydney,2026-05-11
+CUST-00430,User 429,user429@example.com,7535947551,New York,2025-08-21
+CUST-00631,User 630,user630@example.com,15236087,Mumbai,2025-10-23
+CUST-00381,User 380,user380@example.com,1635913060,London,2026-03-08
+CUST-00434,User 433,user433@example.com,0644547106,Singapore,2025-11-16
+CUST-00735,User 734,user734@example.com,8257107420,London,2026-04-19
+CUST-00138,User 137,user137@example.com,3385203944,Singapore,2025-08-27
+CUST-00358,User 357,user357@example.com,07676589,New York,2026-03-07
+CUST-00529,User 528,user528@example.com,1016974182,New York,2025-08-04
+CUST-00222,User 221,user221@example.com,3838957978,Mumbai,2026-06-17
+CUST-00757,User 756,user756@example.com,1234567,New York,2026-02-07
+CUST-00597,User 596,user596@example.com,2714176692,Mumbai,2025-08-27
+CUST-00560,User 559,user559@example.com,8274486351,Sydney,2026-04-13
+CUST-00364,User 363,user363@example.com,7333059925,London,2025-12-08
+CUST-00526,User 525,user525@example.com,7950730627,London,2026-03-03
+CUST-00209,User 208,user208@example.com,2357862352,London,2025-10-28
+CUST-00412,User 411,user411@example.com,4238972350,Sydney,2025-06-24
+CUST-00335,User 334,user334@example.com,4591077012,London,2026-02-15
+CUST-00211,User 210,user210@example.com,26239855,Sydney,2025-11-24
+CUST-00351,User 350,user350@example.com,1234567,New York,2025-10-28
+CUST-00079,User 78,user78@example.com,05244493,Singapore,2026-01-20
+CUST-00030,User 29,user29@example.com,4882266245,Singapore,2025-06-26
+CUST-00281,User 280,user280@example.com,7558708295,Singapore,2026-04-17
+CUST-00586,User 585,user585@example.com,9999999999,Sydney,2025-06-20
+CUST-00753,User 752,user@@domain.com,2452069010,Mumbai,2025-10-22
+CUST-00781,User 780,user780@example.com,1234567,Sydney,2025-10-14
+CUST-00290,User 289,user289@example.com,8972463335,New York,2026-04-16
+CUST-00166,User 165,user165@example.com,0000000000,Mumbai,2026-06-05
+CUST-00606,User 605,user605@example.com,0753194626,New York,2026-02-25
+CUST-00875,User 874,user874@example.com,85603956,Mumbai,2026-03-26
+CUST-00721,User 720,user720@example.com,52613126,Sydney,2025-08-03
+CUST-00066,User 65,user65@example.com,2742089780,New York,2025-11-30
+CUST-00142,User 141,user141@example.com,50848296,New York,2026-03-11
+CUST-00276,User 275,user275@example.com,1234567,New York,2025-12-05
+CUST-00836,User 835,user835@example.com,0969029425,Sydney,2025-09-07
+CUST-00656,User 655,user655@example.com,0685156502,Sydney,2026-05-03
+CUST-00466,User 465,user465@example.com,2423104276,New York,2026-03-18
+CUST-00671,User 670,user670@example.com,9308909181,London,2025-07-25
+CUST-00320,User 319,user319@example.com,7523083682,New York,2026-06-08
+CUST-00399,User 398,user398@example.com,32703582,London,2026-04-30
+CUST-00307,User 306,user306@example.com,1832181596,Sydney,2025-11-18
+CUST-00308,User 307,user307@example.com,3418227088,Singapore,2025-11-12
+CUST-00829,User 828,user828@example.com,8522784993,London,32-01-2025
+CUST-00334,User 333,user333@example.com,0382589750,London,2026-01-05
+CUST-00050,User 49,user49@example.com,7326076979,New York,2026-02-12
+CUST-00826,User 825,user@@domain.com,1491722041,London,2026-05-07
+CUST-00003,User 2,user2@example.com,67366569,Mumbai,2026-03-27
+CUST-00549,User 548,user@@domain.com,1929712286,New York,2026-03-22
+CUST-00353,User 352,user352@example.com,2362441448,Mumbai,2026-05-05
+CUST-00913,User 912,user912@example.com,7339547307,Singapore,2025-06-23
+CUST-00952,User 951,user951@example.com,9550123924,Sydney,2026-01-18
+CUST-00347,User 346,user346@example.com,6578611065,London,2026-01-10
+CUST-00210,User 209,user209@example.com,8404631220,New York,2026-05-26
+CUST-00825,User 824,user824@example.com,0102163694,London,2025-12-13
+CUST-00582,User 581,user581@example.com,31077099,Singapore,2025-09-29
+CUST-00034,User 33,user33@example.com,0023155738,Sydney,32-01-2025
+CUST-00032,User 31,user31@example.com,5062004295,Singapore,2026-03-16
+CUST-00232,User 231,user231@example.com,4190567957,Singapore,2025-08-28
+CUST-00755,User 754,user754@example.com,2191897998,Mumbai,2026-03-24
+CUST-00193,User 192,user192@example.com,7136168037,Mumbai,2026-06-07
+CUST-00515,User 514,user514@example.com,0063059515,New York,2026-05-12
+CUST-00004,User 3,user3@example.com,4553508386,Sydney,2025-11-09
+CUST-00205,User 204,user204@example.com,16485722,London,2025-08-28
+CUST-00540,User 539,user539@example.com,0000000000,Mumbai,2025-08-21
+CUST-00663,User 662,user662@example.com,52427032,Singapore,2025-10-11
+CUST-00989,User 988,user988@example.com,5941625816,New York,2025-11-15
+CUST-00110,User 109,user109@example.com,7337651927,Sydney,2025-09-19
+CUST-00603,User 602,user602@example.com,9912452943,Mumbai,32-01-2025
+CUST-00078,User 77,user77@example.com,8333421385,London,2025-09-27
+CUST-00085,User 84,user84@example.com,20154050,Singapore,2025-10-04
+CUST-00527,User 526,user526@example.com,1796014695,Sydney,2025-08-27
+CUST-00083,User 82,user82@example.com,0000000000,New York,2025-12-02
+CUST-00255,User 254,user254@example.com,2881403307,Singapore,2025-08-02
+CUST-00765,User 764,user764@example.com,5662927411,Sydney,2026-06-03
+CUST-00429,User 428,user428@example.com,9560588877,London,2026-04-27
+CUST-00916,User 915,user915@example.com,5817995444,London,2025-10-28
+CUST-00524,User 523,user523@example.com,2484293143,Singapore,2025-11-26
+CUST-00468,User 467,user467@example.com,7896050716,Mumbai,2026-02-12
+CUST-00645,User 644,user644@example.com,81233751,Mumbai,2025-10-01
+CUST-00006,User 5,user5@example.com,06456105,Singapore,2026-05-30
+CUST-00406,User 405,user405@example.com,8205251030,New York,2026-01-30
+CUST-00469,User 468,user468@example.com,6280959372,Mumbai,2026-04-24
+CUST-00098,User 97,user97@example.com,8794209153,Singapore,2025-12-21
+CUST-00927,,user926@example.com,90209840,Sydney,2025-10-28
+CUST-00360,User 359,user359@example.com,0000000000,New York,2025-12-04
+CUST-00877,User 876,user876@example.com,9463339181,Singapore,2026-04-01
+CUST-00267,User 266,user266@example.com,9176318196,Mumbai,2025-10-03
+CUST-00423,User 422,user422@example.com,2995299436,Singapore,2026-04-30
+CUST-00463,User 462,user462@example.com,5308563662,Sydney,2025-11-25
+CUST-00696,User 695,user695@example.com,2673672584,London,2026-05-04
+CUST-00974,User 973,user973@example.com,8721389331,Mumbai,2025-09-13
+CUST-00494,User 493,user493@example.com,4619387896,Mumbai,2025-08-13
+CUST-00119,User 118,user@@domain.com,72838174,Sydney,2025-07-20
+CUST-00972,User 971,user971@example.com,3287376308,Singapore,2025-10-20
+CUST-00251,User 250,user250@example.com,5289253739,Singapore,2025-11-01
+CUST-00343,User 342,user342@example.com,3240089225,London,2026-03-04
+CUST-00010,User 9,user9@example.com,8384088863,London,2026-01-03
+CUST-00197,User 196,user196@example.com,12345,Singapore,2025-08-07
+CUST-00742,User 741,user741@example.com,9128045617,Mumbai,2025-07-11
+CUST-00082,User 81,user81@example.com,9806675645,Mumbai,2026-04-09
+CUST-00949,User 948,user948@example.com,0948172147,London,2026-03-27
+CUST-00480,User 479,user@@domain.com,71466251,Singapore,2025-07-01
+CUST-00626,User 625,user@@domain.com,2170104308,New York,2025-11-11
+CUST-00240,User 239,user239@example.com,69389917,Mumbai,2025-10-08
+CUST-00293,User 292,user292@example.com,3275362592,Sydney,2026-04-14
+CUST-00212,User 211,user211@example.com,31030451,London,2025-07-31
+CUST-00901,User 900,user900@example.com,0018397764,Sydney,2025-06-30
+CUST-00362,User 361,user361@example.com,3024243743,Sydney,2026-04-04
+CUST-00533,User 532,user532@example.com,1718432782,New York,2026-02-27
+CUST-00228,User 227,user227@example.com,1234567,Mumbai,2026-04-09
+CUST-00865,User 864,user864@example.com,4357935196,Mumbai,2026-04-02
+CUST-00363,User 362,user362@example.com,1234567,Singapore,2026-05-20
+CUST-00853,User 852,user852@example.com,5878527889,London,2026-01-04
+CUST-00955,User 954,user954@example.com,4089254462,Mumbai,2025-09-26
+CUST-00965,User 964,user964@example.com,8236198983,Mumbai,2026-02-09
+CUST-00366,User 365,user365@example.com,6140735257,Singapore,2025-09-23
+CUST-00771,User 770,user770@example.com,7140278242,Singapore,2026-02-14
+CUST-00860,User 859,user859@example.com,1500311536,Sydney,2025-07-03
+CUST-00372,User 371,user371@example.com,86995758,Mumbai,2026-01-05
+CUST-00008,User 7,user7@example.com,3396314524,London,2025-10-25
+CUST-00156,User 155,user155@example.com,1655157659,Singapore,2025-09-06
+CUST-00546,User 545,user545@example.com,9999999999,London,2025-09-08
+CUST-00808,User 807,user807@example.com,7120102726,Sydney,2025-11-13
+CUST-00486,User 485,user485@example.com,9889450171,Mumbai,2026-06-05
+CUST-00585,User 584,user584@example.com,5627331119,Mumbai,2026-06-05
+CUST-00786,User 785,user785@example.com,9848423085,New York,2025-10-08
+CUST-00571,User 570,user570@example.com,5629690082,London,2025-06-26
+CUST-00478,User 477,user477@example.com,1828460286,Sydney,2025-12-04
+CUST-00583,User 582,user582@example.com,4341828519,New York,2025-08-22
+CUST-00943,User 942,user942@example.com,2222211791,Mumbai,2026-06-16
+CUST-00698,User 697,user697@example.com,7685046368,Singapore,2026-01-24
+CUST-00833,User 832,user832@example.com,5055453374,London,2025-12-04
+CUST-00535,User 534,user534@example.com,9574048788,Singapore,2026-03-07
+CUST-00588,User 587,user587@example.com,03809038,Mumbai,2026-04-29
+CUST-00715,User 714,user714@example.com,1488135703,Sydney,2025-07-11
+CUST-00452,User 451,user451@example.com,0000000000,Mumbai,2025-06-27
+CUST-00457,User 456,user456@example.com,1234567,Mumbai,2025-11-15
+CUST-00229,User 228,user228@example.com,2301670476,Singapore,2025-10-12
+CUST-00921,User 920,user920@example.com,0354523563,Singapore,2026-03-14
+CUST-00750,User 749,user749@example.com,1647857169,New York,2025-08-10
+CUST-00213,User 212,user212@example.com,6124318122,Singapore,2025-09-21
+CUST-00080,User 79,user79@example.com,1869257228,London,2026-04-03
+CUST-00149,User 148,user@@domain.com,4835008958,London,2026-03-01
+CUST-00303,User 302,user302@example.com,8352925999,Sydney,2025-09-01
+CUST-00666,User 665,user665@example.com,47568044,New York,2026-05-18
+CUST-00329,User 328,user328@example.com,4690392988,Singapore,2025-07-31
+CUST-00670,User 669,user@@domain.com,3712027182,London,2025-07-06
+CUST-00345,User 344,user344@example.com,5119999959,Sydney,2026-03-13
+CUST-00712,User 711,user711@example.com,12345,London,32-01-2025
+CUST-00508,User 507,user507@example.com,3367400570,New York,2026-05-01
+CUST-00134,User 133,user133@example.com,2267775045,New York,2026-06-08
+CUST-00555,User 554,user554@example.com,9304496521,Singapore,2025-10-05
+CUST-00312,User 311,user@@domain.com,2975350011,London,2026-06-09
+CUST-00759,,user758@example.com,8561149715,New York,2025-12-24
+CUST-00500,User 499,user499@example.com,99617350,Singapore,2026-01-22
+CUST-00001,User 0,user0@example.com,05381264,London,2025-10-28
+CUST-00317,User 316,user316@example.com,0571295601,Singapore,2025-09-16
+CUST-00714,User 713,user713@example.com,2965581509,New York,2025-08-09
+CUST-00552,User 551,user551@example.com,0089197343,London,2026-04-18
+CUST-00804,User 803,user803@example.com,64049964,London,2025-11-26
+CUST-00537,User 536,user536@example.com,6929146119,Sydney,2025-08-02
+CUST-00746,User 745,user745@example.com,71610595,New York,2026-01-10
+CUST-00846,User 845,user845@example.com,56680176,New York,2026-06-15
+CUST-00173,User 172,user172@example.com,0286101749,London,2026-04-03
+CUST-00126,User 125,user125@example.com,7195274187,Sydney,2025-07-21
+CUST-00990,User 989,user989@example.com,9000920142,London,2026-05-31
+CUST-00424,User 423,user423@example.com,9871406911,Singapore,2026-03-17
+CUST-00809,User 808,user@@domain.com,9729758188,Mumbai,2025-11-21
+CUST-00912,User 911,user911@example.com,1508163488,Singapore,2025-11-25
+CUST-00091,User 90,user90@example.com,8435415313,London,2025-08-12
+CUST-00948,User 947,user947@example.com,6370790797,London,2025-12-25
+CUST-00182,User 181,user181@example.com,72032401,Mumbai,2025-07-01
+CUST-00275,User 274,user274@example.com,9999999999,New York,2025-08-29
+CUST-00904,User 903,user903@example.com,5926369531,New York,2026-06-04
+CUST-00070,User 69,user69@example.com,2277700695,New York,2025-12-03
+CUST-00292,User 291,user291@example.com,4118910496,New York,2026-05-28
+CUST-00132,User 131,user131@example.com,4614727454,Singapore,2026-04-14
+CUST-00301,User 300,user300@example.com,3938058323,Sydney,2025-11-09
+CUST-00933,User 932,user932@example.com,8469104358,Sydney,2026-04-28
+CUST-00327,User 326,user326@example.com,9307619593,Mumbai,2026-02-04
+CUST-00145,User 144,user144@example.com,8486815507,London,2025-10-23
+CUST-00498,User 497,user497@example.com,9418855316,Mumbai,2025-10-24
+CUST-00678,User 677,user677@example.com,5600300274,Sydney,2026-03-02
+CUST-00951,User 950,user950@example.com,1814650566,Sydney,2025-07-28
+CUST-00136,User 135,user135@example.com,6132455535,Singapore,32-01-2025
+CUST-00782,User 781,user781@example.com,51088175,Singapore,32-01-2025
+CUST-00165,User 164,user164@example.com,4999536268,Mumbai,2025-12-12
+CUST-00029,User 28,user28@example.com,7241758891,London,2025-11-30
+CUST-00961,User 960,user960@example.com,5604743658,Sydney,2025-07-12
+CUST-00194,User 193,user193@example.com,7150703895,Mumbai,2026-05-15
+CUST-00962,User 961,user961@example.com,6737252187,Mumbai,2025-12-25
+CUST-00644,User 643,user643@example.com,0180268140,London,2026-06-13
+CUST-00170,User 169,user169@example.com,8159492789,Mumbai,2026-03-24
+CUST-00986,User 985,user985@example.com,90360401,Sydney,2025-10-04
+CUST-00141,User 140,user140@example.com,0722337840,Singapore,2026-02-28
+CUST-00174,User 173,user173@example.com,7463082001,Mumbai,2025-07-14
+CUST-00007,User 6,user6@example.com,1352767717,Sydney,2025-08-27
+CUST-00897,User 896,user896@example.com,83321718,Singapore,2026-02-19
+CUST-00482,User 481,user481@example.com,50552179,Sydney,2025-12-13
+CUST-00074,User 73,user73@example.com,8238012419,New York,2025-11-26
+CUST-00690,User 689,user689@example.com,8420135465,New York,2025-08-01
+CUST-00584,User 583,user583@example.com,30114721,Sydney,2025-07-18
+CUST-00239,User 238,user238@example.com,0758663148,Mumbai,2026-03-02
+CUST-00146,User 145,user145@example.com,0832892359,Sydney,2025-12-18
+CUST-00800,User 799,user799@example.com,1234567,Singapore,2025-08-22
+CUST-00235,User 234,user234@example.com,8435538040,Singapore,2026-05-06
+CUST-00221,User 220,user220@example.com,08659067,Singapore,2025-10-07
+CUST-00479,User 478,user478@example.com,12345,New York,2025-12-16
+CUST-00719,User 718,user718@example.com,23605206,Singapore,2025-09-17
+CUST-00133,User 132,user132@example.com,4463032745,Mumbai,2026-01-03
+CUST-00157,User 156,user156@example.com,1234567,Singapore,2026-04-02
+CUST-00985,User 984,user984@example.com,0597442312,Mumbai,2025-11-13
+CUST-00186,User 185,user185@example.com,9999999999,Sydney,2025-12-14
+CUST-00042,User 41,user41@example.com,29905107,Sydney,2026-03-31
+CUST-00617,User 616,user616@example.com,01855038,Sydney,2025-07-19
+CUST-00109,User 108,user108@example.com,1233835525,Singapore,2026-02-17
+CUST-00595,User 594,user594@example.com,5365519317,London,2026-04-30
+CUST-00057,User 56,user56@example.com,2503590536,New York,2026-01-25
+CUST-00409,User 408,user408@example.com,14935039,Singapore,2025-07-31
+CUST-00446,User 445,user445@example.com,3242192812,Singapore,2026-03-30
+CUST-00568,User 567,user567@example.com,6364289563,Singapore,2025-08-06
+CUST-00869,User 868,user868@example.com,82838991,London,2025-08-23
+CUST-00025,User 24,user24@example.com,1609656618,Singapore,2025-08-12
+CUST-00421,User 420,user420@example.com,28103851,Sydney,2026-03-14
+CUST-00450,User 449,user449@example.com,3314437415,Sydney,2026-06-08
+CUST-00536,User 535,user535@example.com,4990336259,New York,32-01-2025
+CUST-00779,User 778,user778@example.com,51513818,Mumbai,2025-09-22
+CUST-00448,User 447,user447@example.com,5992782177,New York,32-01-2025
+CUST-00935,User 934,user934@example.com,1234567,London,2026-05-30
+CUST-00339,User 338,user338@example.com,55533655,Sydney,2026-05-06
+CUST-00052,User 51,user51@example.com,83957227,New York,2026-05-20
+CUST-00716,User 715,user715@example.com,4726224133,Singapore,2026-05-17
+CUST-00520,User 519,user519@example.com,1933009433,London,2025-12-11
+CUST-00929,User 928,user928@example.com,9020043453,New York,2025-12-31
+CUST-00639,User 638,user638@example.com,58332138,Singapore,2026-05-07
+CUST-00265,User 264,user@@domain.com,7146547593,New York,2025-09-05
+CUST-00542,User 541,user541@example.com,6975285816,Sydney,2026-04-25
+CUST-00718,User 717,user717@example.com,40507398,Mumbai,2025-06-27
+CUST-00689,User 688,user688@example.com,1546427702,Singapore,2025-10-19
+CUST-00590,User 589,user589@example.com,0459336474,New York,2026-01-25
+CUST-00523,User 522,user522@example.com,1589220492,Sydney,2025-07-21
+CUST-00451,User 450,user450@example.com,8220274379,London,2025-11-21
+CUST-00019,User 18,user18@example.com,2692312051,Mumbai,2026-04-27
+CUST-00723,User 722,user722@example.com,92552419,New York,2026-05-11
+CUST-00487,User 486,user486@example.com,3760020782,Sydney,2026-05-26
+CUST-00573,User 572,user572@example.com,56335947,London,2025-12-08
+CUST-00437,User 436,user436@example.com,7078938250,Mumbai,2026-05-04
+CUST-00368,User 367,user367@example.com,13704887,Mumbai,2025-08-22
+CUST-00084,User 83,user83@example.com,7782947281,Singapore,2025-11-17
+CUST-00062,User 61,user61@example.com,2065047742,Sydney,2025-07-21
+CUST-00441,User 440,user440@example.com,8003361522,New York,2026-04-23
+CUST-00273,User 272,user272@example.com,8553021157,New York,2025-09-15
+CUST-00286,User 285,user285@example.com,4831861464,London,2025-12-15
+CUST-00361,,user360@example.com,12345,London,2025-07-03
+CUST-00355,User 354,user354@example.com,11372074,New York,2026-03-11
+CUST-00653,User 652,user652@example.com,3762479657,Singapore,2025-10-26
+CUST-00279,User 278,user278@example.com,9121020458,Singapore,2025-12-10
+CUST-00013,User 12,user@@domain.com,98596663,Singapore,2025-07-03
+CUST-00183,User 182,user182@example.com,2330683473,Sydney,2025-12-24
+CUST-00369,User 368,user368@example.com,5750481555,Singapore,2026-05-31
+CUST-00496,User 495,user495@example.com,81188548,Sydney,2026-02-10
+CUST-00622,User 621,user@@domain.com,6213690486,Singapore,2025-09-02
+CUST-00224,User 223,user223@example.com,42077687,New York,2025-11-24
+CUST-00811,User 810,user810@example.com,6617471625,Singapore,2025-10-15
+CUST-00706,User 705,user705@example.com,9991789916,New York,2025-08-12
+CUST-00507,User 506,user506@example.com,3225110727,New York,2025-07-13
+CUST-00550,User 549,user549@example.com,6580998218,London,2025-07-17
+CUST-00589,User 588,user588@example.com,6545765666,New York,2025-08-02
+CUST-00994,User 993,user993@example.com,1145413400,New York,2026-03-12
+CUST-00177,User 176,user176@example.com,0336156192,Singapore,2026-05-11
+CUST-00741,User 740,user740@example.com,2979531968,London,2026-05-05
+CUST-00634,User 633,user633@example.com,6159140414,London,2025-07-09
+CUST-00592,User 591,user591@example.com,0952185161,New York,2026-02-16
+CUST-00591,User 590,user590@example.com,75136495,Sydney,2026-05-26
+CUST-00394,User 393,user393@example.com,8629729123,Mumbai,2026-01-16
+CUST-00164,,user163@example.com,1234567,Mumbai,2025-12-01
+CUST-00249,User 248,user248@example.com,8467640464,London,2025-09-17
+CUST-00708,User 707,user707@example.com,0031462973,London,2026-01-27
+CUST-00894,User 893,user893@example.com,8475137213,Sydney,2026-01-24
+CUST-00676,User 675,user675@example.com,7359541570,New York,2026-03-18
+CUST-00376,User 375,user375@example.com,0027916000,New York,2025-07-13
+CUST-00413,User 412,user412@example.com,0533926190,Mumbai,2026-05-19
+CUST-00075,User 74,user74@example.com,9769531550,New York,2026-04-15
+CUST-00114,User 113,user113@example.com,2995424136,Sydney,2025-07-30
+CUST-00579,User 578,user578@example.com,68411066,Sydney,2025-12-21
+CUST-00939,User 938,user938@example.com,06799547,Sydney,2025-09-09
+CUST-00391,User 390,user390@example.com,4519918289,London,2025-10-05
+CUST-00105,User 104,user104@example.com,58074434,Sydney,2025-09-14
+CUST-00115,User 114,user114@example.com,8545120577,New York,2026-03-24
+CUST-00418,User 417,user417@example.com,8839526114,Mumbai,2025-11-07
+CUST-00594,User 593,user@@domain.com,6592311024,New York,2026-04-23
+CUST-00458,,user457@example.com,6620758071,Mumbai,2025-07-12
+CUST-00410,User 409,user409@example.com,9062570576,London,2025-06-29
+CUST-00093,,user92@example.com,3395639142,Mumbai,2026-02-22
+CUST-00569,User 568,user568@example.com,0000000000,Mumbai,2026-01-16
+CUST-00090,User 89,user89@example.com,7133580488,Singapore,2026-05-23
+CUST-00337,User 336,user336@example.com,9132374919,London,2026-05-07
+CUST-00999,User 998,user998@example.com,32328709,New York,2025-12-06
+CUST-00930,User 929,user929@example.com,0610563792,New York,2026-03-10
+CUST-00942,User 941,user941@example.com,12345,London,2026-06-01
+CUST-00612,User 611,user611@example.com,1626873975,Sydney,2025-12-03
+CUST-00600,User 599,user599@example.com,1439108548,New York,2025-09-30
+CUST-00618,User 617,user617@example.com,9234372447,Sydney,2026-02-08
+CUST-00095,User 94,user94@example.com,42391595,London,2026-05-09
+CUST-00012,User 11,user11@example.com,84510517,Singapore,2025-08-29
+CUST-00397,User 396,user396@example.com,1678666638,Singapore,2025-07-27
+CUST-00874,User 873,user873@example.com,2567094019,Mumbai,2026-01-25
+CUST-00044,User 43,user43@example.com,99157138,New York,2025-11-13
+CUST-00043,User 42,user42@example.com,2953986018,London,2025-11-12
+CUST-00330,User 329,user329@example.com,7964270070,New York,2026-04-11
+CUST-00168,User 167,user167@example.com,7485144000,Sydney,32-01-2025
+CUST-00501,User 500,user500@example.com,2469740728,Sydney,2026-04-05
+CUST-00885,User 884,user884@example.com,3580022605,New York,2025-07-09
+CUST-00604,User 603,user603@example.com,06470223,New York,2026-04-07
+CUST-00893,,user892@example.com,5420435154,London,2025-12-08
+CUST-00101,User 100,user100@example.com,3018527038,Singapore,2026-03-11
+CUST-00427,User 426,user426@example.com,9754264536,Mumbai,2026-03-25
+CUST-00179,User 178,user178@example.com,6283856697,Mumbai,2025-08-09
+CUST-00445,User 444,user444@example.com,32556433,New York,2025-09-05
+CUST-00417,User 416,user416@example.com,90756825,Singapore,2025-10-14
+CUST-00654,User 653,user653@example.com,4791152734,London,2026-05-11
+CUST-00891,User 890,user890@example.com,4033707489,Mumbai,2026-01-15
+CUST-00665,User 664,user664@example.com,7694465460,Singapore,2026-03-30
+CUST-00178,User 177,user177@example.com,0040812440,London,2026-04-26
+CUST-00396,User 395,user395@example.com,0958073203,Singapore,2026-03-12
+CUST-00683,User 682,user682@example.com,2165641144,Singapore,2025-07-23
+CUST-00802,User 801,user801@example.com,2767312691,London,2025-06-27
+CUST-00971,User 970,user970@example.com,8494858596,Singapore,2025-12-17
+CUST-00981,User 980,user980@example.com,36436334,New York,2026-04-07
+CUST-00384,User 383,user383@example.com,1234567,Sydney,2026-03-17
+CUST-00967,User 966,user966@example.com,7172484031,Singapore,2025-12-03
+CUST-00619,User 618,user618@example.com,0719252373,Singapore,2026-04-07
+CUST-00258,User 257,user257@example.com,2864086936,Mumbai,2025-12-15
+CUST-00336,User 335,user335@example.com,6398859433,Sydney,2026-03-15
+CUST-00016,User 15,user15@example.com,0000000000,Sydney,2026-01-22
+CUST-00636,User 635,user635@example.com,0100562246,Mumbai,2025-07-18
+CUST-00325,User 324,user324@example.com,0572380497,Mumbai,2025-10-13
+CUST-00766,User 765,user765@example.com,8175263206,Mumbai,2025-12-10
+CUST-00223,User 222,user222@example.com,1234567,New York,2026-04-14
+CUST-00180,User 179,user179@example.com,8523576099,New York,2025-11-07
+CUST-00994,User 993,user993@example.com,1145413400,New York,2026-03-12
+CUST-00522,User 521,user521@example.com,9288852460,Mumbai,2025-11-09
+CUST-00023,User 22,user22@example.com,3969914198,New York,2025-08-03
+CUST-00357,User 356,user@@domain.com,3499950491,Singapore,2026-02-13
+CUST-00680,,user679@example.com,0693443133,New York,2025-10-31
+CUST-00870,User 869,user869@example.com,9139789530,New York,2025-10-03
+CUST-00341,User 340,user340@example.com,5707083211,London,2026-05-05
+CUST-00432,User 431,user431@example.com,3067885533,Mumbai,2026-04-09
+CUST-00803,User 802,user802@example.com,86518901,Sydney,2025-11-20
+CUST-00842,User 841,user@@domain.com,2735331241,New York,2026-05-09
+CUST-00204,User 203,user203@example.com,3833940204,London,2025-08-08
+CUST-00637,User 636,user636@example.com,6813565819,New York,2025-09-06
+CUST-00094,User 93,user93@example.com,30171879,Singapore,2025-10-19
+CUST-00807,User 806,user@@domain.com,6684707665,Singapore,2026-04-26
+CUST-00069,User 68,user68@example.com,5357253799,Sydney,2025-10-22
+CUST-00629,User 628,user628@example.com,1234567,Mumbai,2025-11-07
+CUST-00285,User 284,user284@example.com,7497741059,London,2025-11-10
+CUST-00886,User 885,user885@example.com,5155348224,London,2025-12-08
+CUST-00435,User 434,user434@example.com,69687488,New York,2025-06-28
+CUST-00154,User 153,user153@example.com,8743964392,Mumbai,2025-11-06
+CUST-00076,User 75,user75@example.com,7395614908,London,2026-05-25
+CUST-00738,User 737,user737@example.com,0936263432,New York,2025-09-06
+CUST-00447,User 446,user446@example.com,6519653045,Sydney,2025-10-19
+CUST-00189,User 188,user@@domain.com,8816328577,Mumbai,2026-06-16
+CUST-00272,,user271@example.com,69334424,New York,2026-01-30
+CUST-00237,User 236,user236@example.com,4152633233,London,2025-12-29
+CUST-00488,User 487,user487@example.com,4679224064,Sydney,2026-06-08
+CUST-00118,User 117,user117@example.com,2865857812,Sydney,2025-07-16
+CUST-00827,User 826,user826@example.com,1234567,Mumbai,2025-07-15
+CUST-00513,User 512,user512@example.com,2534184967,New York,2025-10-09
+CUST-00558,User 557,user557@example.com,51109486,London,2025-07-13
+CUST-00598,User 597,user597@example.com,78558521,London,2026-04-25
+CUST-00127,User 126,user@@domain.com,6638203252,Mumbai,2025-08-17
+CUST-00117,User 116,user116@example.com,44540276,London,2026-06-03
+CUST-00474,User 473,user473@example.com,50528462,Sydney,2026-02-06
+CUST-00966,User 965,user965@example.com,0000000000,London,2025-08-09
+CUST-00058,User 57,user57@example.com,09146112,Sydney,32-01-2025
+CUST-00681,User 680,user680@example.com,0100705605,Mumbai,2025-09-06
+CUST-00921,User 920,user920@example.com,0354523563,Singapore,2026-03-14
+CUST-00370,User 369,user@@domain.com,1762458325,London,2026-01-13
+CUST-00269,User 268,user268@example.com,5474041209,Mumbai,2025-10-17
+CUST-00047,User 46,user46@example.com,8996575414,London,2025-06-26
+CUST-00350,User 349,user349@example.com,7238162343,Sydney,2025-06-21
+CUST-00196,User 195,user195@example.com,45609804,Singapore,2026-03-14
+CUST-00088,User 87,user87@example.com,5617421851,New York,2025-07-15
+CUST-00843,User 842,user842@example.com,8027318926,Sydney,2025-07-23
+CUST-00744,User 743,user743@example.com,7536785974,Singapore,2026-04-30
+CUST-00264,User 263,user263@example.com,1181697196,Mumbai,2026-06-05
+CUST-00444,User 443,user443@example.com,0000000000,Sydney,2025-09-14
+CUST-00810,User 809,user809@example.com,6970377655,Mumbai,2026-02-05
+CUST-00305,User 304,user304@example.com,20032428,Singapore,2026-01-15
+CUST-00342,User 341,user341@example.com,09707876,Sydney,2026-04-10
+CUST-00605,User 604,user604@example.com,19068434,London,2025-07-08
+CUST-00977,User 976,user976@example.com,8242057937,London,2025-07-09
+CUST-00150,User 149,user149@example.com,25090486,Sydney,2025-12-29
+CUST-00125,User 124,user124@example.com,9183109347,Singapore,2026-01-09
+CUST-00794,,user793@example.com,0862437647,Singapore,2025-12-24
+CUST-00831,User 830,user830@example.com,8459666261,Sydney,2026-04-06
+CUST-00051,User 50,user50@example.com,7481808711,Mumbai,2025-07-04
+CUST-00354,User 353,user353@example.com,1234567,London,2025-12-18
+CUST-00936,User 935,user935@example.com,5908028540,London,2025-08-22
+CUST-00143,User 142,user142@example.com,4269598152,Mumbai,2025-12-19
+CUST-00471,User 470,user470@example.com,9999999999,New York,2025-09-11
+CUST-00400,User 399,user399@example.com,1524337161,Sydney,2026-04-30
+CUST-00632,User 631,user631@example.com,9934505609,London,2025-11-04
+CUST-00321,User 320,user320@example.com,7270091555,London,2025-08-08
+CUST-00020,User 19,user19@example.com,0426404711,Sydney,2026-01-01
+CUST-00818,User 817,user817@example.com,1579913866,Singapore,2025-12-10
+CUST-00801,User 800,user800@example.com,45495958,New York,2026-05-22
+CUST-00817,User 816,user816@example.com,3402185593,Mumbai,2025-10-24
+CUST-00408,User 407,user407@example.com,3884282781,New York,2025-09-09
+CUST-00538,User 537,user537@example.com,0585454640,Mumbai,2026-02-15
+CUST-00627,User 626,user626@example.com,78436691,New York,2026-01-25
+CUST-00039,User 38,user38@example.com,2441689130,New York,2025-08-22
+CUST-00176,User 175,user@@domain.com,07153104,Sydney,2026-02-06
+CUST-00246,User 245,user245@example.com,7062100747,Singapore,2025-11-27
+CUST-00837,User 836,user836@example.com,3906825970,New York,2025-08-07
+CUST-00674,User 673,user673@example.com,06880454,London,2026-06-16
+CUST-00762,User 761,user761@example.com,60567384,Mumbai,2025-10-02
+CUST-00867,User 866,user866@example.com,9999999999,London,2025-08-04
+CUST-00155,User 154,user154@example.com,1157219840,Mumbai,2026-01-11
+CUST-00288,User 287,user287@example.com,1234567,Sydney,2025-10-25
+CUST-00821,User 820,user820@example.com,1571722011,London,2025-09-11
+CUST-00570,User 569,user@@domain.com,8342483318,Sydney,2025-12-03
+CUST-00751,User 750,user750@example.com,1342178271,Sydney,2025-07-30
+CUST-00018,User 17,user17@example.com,8259697002,New York,2025-12-08
+CUST-00128,User 127,user127@example.com,0071906419,Sydney,2026-04-28
+CUST-00323,User 322,user322@example.com,4495740682,Mumbai,2026-03-19
+CUST-00256,User 255,user255@example.com,8499690017,New York,2026-04-03
+CUST-00775,User 774,user774@example.com,0214313038,Sydney,2026-06-01
+CUST-00975,User 974,user974@example.com,9208127083,New York,2025-07-25
+CUST-00191,User 190,user190@example.com,3257703702,London,2025-08-04
+CUST-00116,User 115,user115@example.com,1427665481,Singapore,2026-02-12
+CUST-00623,User 622,user622@example.com,9281606866,Singapore,2026-03-24
+CUST-00607,User 606,user606@example.com,2252490480,London,2025-10-23
+CUST-00181,User 180,user180@example.com,5701049556,Mumbai,2025-12-23
+CUST-00302,User 301,user301@example.com,8574446764,Sydney,2026-06-11
+CUST-00423,User 422,user422@example.com,2995299436,Singapore,2026-04-30
+CUST-00900,User 899,user899@example.com,2784066915,Mumbai,2026-05-03
+CUST-00731,User 730,user730@example.com,73902585,Singapore,2026-06-11
+CUST-00844,User 843,user@@domain.com,7451102998,Sydney,2025-09-22
+CUST-00668,User 667,user667@example.com,38864805,London,2025-09-28
+CUST-00518,User 517,user517@example.com,14222408,Mumbai,2025-08-07
+CUST-00995,User 994,user994@example.com,6335558468,London,2026-04-03
+CUST-00046,User 45,user45@example.com,7787116345,London,2025-06-27
+CUST-00918,User 917,user917@example.com,38859892,New York,2025-09-19
+CUST-00158,User 157,user157@example.com,2334425586,Mumbai,2025-12-15
+CUST-00752,User 751,user751@example.com,7478431660,Sydney,2026-06-01
+CUST-00172,User 171,user171@example.com,5677685511,Singapore,2025-07-15
+CUST-00017,User 16,user16@example.com,3912676328,Mumbai,2026-02-26
+CUST-00512,User 511,user511@example.com,76103433,London,32-01-2025
+CUST-00049,User 48,user48@example.com,3142130671,New York,2026-05-11
+CUST-00982,User 981,user981@example.com,3273465303,Sydney,2025-12-06
+CUST-00849,User 848,user848@example.com,7290084271,New York,2026-05-20
+CUST-00516,User 515,user515@example.com,11098457,Singapore,2026-01-18
+CUST-00693,User 692,user692@example.com,92754288,Mumbai,2025-12-24
+CUST-00481,User 480,user480@example.com,4804747902,Singapore,2025-07-11
+CUST-00284,User 283,user283@example.com,4927391235,London,2026-03-12
+CUST-00850,User 849,user849@example.com,0238581677,Singapore,2025-09-18
+CUST-00661,User 660,user660@example.com,9391121858,New York,2026-03-21
+CUST-00226,User 225,user225@example.com,0531685051,Mumbai,2025-06-21
+CUST-00027,User 26,user26@example.com,8102169945,Mumbai,32-01-2025
+CUST-00790,User 789,user789@example.com,1234567,Mumbai,2026-03-22
+CUST-00438,User 437,user437@example.com,1009576162,New York,2026-02-17
+CUST-00960,User 959,user959@example.com,6455177337,Singapore,2026-02-24
+CUST-00365,User 364,user364@example.com,81173669,Mumbai,2026-03-25
+CUST-00230,User 229,user@@domain.com,5591983210,Sydney,2025-12-06
+CUST-00038,User 37,user37@example.com,5030595791,Mumbai,2025-12-24
+CUST-00976,User 975,user975@example.com,3607265676,Singapore,2025-11-27
+CUST-00375,User 374,user374@example.com,5173422631,Sydney,2026-01-09
+CUST-00470,User 469,user469@example.com,7324921741,Mumbai,2026-05-22
+CUST-00978,User 977,user977@example.com,68972882,New York,2026-01-15
+CUST-00859,User 858,user858@example.com,8006240034,Singapore,2026-05-26
+CUST-00713,User 712,user712@example.com,7704628052,London,2025-11-06
+CUST-00733,User 732,user732@example.com,9025715830,Singapore,2026-05-14
+CUST-00195,User 194,user194@example.com,56095929,Mumbai,2026-02-02
+CUST-00910,User 909,user909@example.com,8456284869,Mumbai,32-01-2025
+CUST-00873,User 872,user872@example.com,4375767946,New York,2025-08-27
+CUST-00504,User 503,user503@example.com,3896209885,London,2026-03-13
+CUST-00980,User 979,user979@example.com,9861122977,Sydney,2026-01-02
+CUST-00883,User 882,user882@example.com,9867457229,Mumbai,2026-05-10
+CUST-00580,User 579,user579@example.com,4742967040,Sydney,2026-02-14
+CUST-00979,User 978,user978@example.com,9918507266,Sydney,2025-10-25
+CUST-00163,User 162,user162@example.com,36553502,New York,2025-09-03
+CUST-00709,User 708,user708@example.com,12345,Singapore,2025-10-26
+CUST-00153,User 152,user152@example.com,1662021318,Mumbai,2025-08-15
+CUST-00688,User 687,user687@example.com,7785346381,Singapore,2026-04-19
+CUST-00707,User 706,user706@example.com,3563467368,Sydney,2026-01-05
+CUST-00763,User 762,user762@example.com,8119070645,New York,2026-03-13
+CUST-00112,User 111,user111@example.com,6222717227,New York,2026-02-10
+CUST-00227,User 226,user226@example.com,72137983,Sydney,2025-07-07
+CUST-00695,User 694,user694@example.com,7627213386,Sydney,2026-03-30
+CUST-00104,User 103,user103@example.com,2908823219,London,2025-10-08
+CUST-00422,User 421,user421@example.com,98365032,Mumbai,2025-12-23
+CUST-00420,User 419,user419@example.com,9999999999,London,2026-04-16
+CUST-00758,User 757,user757@example.com,1234567,Sydney,2025-07-08
+CUST-00587,User 586,user586@example.com,0412926496,Singapore,2026-03-12
+CUST-00788,User 787,user787@example.com,5142701238,New York,2026-02-09
+CUST-00673,User 672,user672@example.com,3725154235,Sydney,2026-01-24
+CUST-00120,User 119,user119@example.com,8738016970,Sydney,2025-08-18
+CUST-00054,User 53,user53@example.com,9004995017,Mumbai,2026-05-13
+CUST-00152,User 151,user151@example.com,0735817259,Sydney,2025-10-19
+CUST-00404,User 403,user403@example.com,13689812,New York,2026-05-29
+CUST-00954,User 953,user953@example.com,28756998,Singapore,2026-04-26
+CUST-00208,User 207,user207@example.com,6942268862,Sydney,2026-01-14
+CUST-00659,User 658,user658@example.com,9267300899,London,2026-01-07
+CUST-00852,User 851,user851@example.com,33063340,Mumbai,2025-12-12
+CUST-00988,User 987,user987@example.com,8284069493,Singapore,2025-09-22
+CUST-00009,User 8,user8@example.com,60392582,Singapore,2025-08-27
+CUST-00909,User 908,user908@example.com,5808495248,Mumbai,2025-12-21
+CUST-00037,User 36,user36@example.com,1982986603,Mumbai,2026-05-04
+CUST-00453,User 452,user452@example.com,6626291039,New York,2026-05-19
+CUST-00652,User 651,user651@example.com,1663510956,London,2026-01-13
+CUST-00254,User 253,user253@example.com,0119393516,Mumbai,2025-09-23
+CUST-00304,User 303,user303@example.com,3288666437,New York,2025-08-22
+CUST-00754,User 753,user753@example.com,5935939101,New York,2026-05-28
+CUST-00572,,user571@example.com,00505177,London,2026-05-14
+CUST-00624,User 623,user623@example.com,05400741,Mumbai,2025-09-24
+CUST-00717,User 716,user716@example.com,8689976583,New York,2025-12-17
+CUST-00905,User 904,user904@example.com,1484041019,Singapore,2026-03-04
+CUST-00263,User 262,user262@example.com,5483937319,New York,2026-05-21
+CUST-00611,User 610,user610@example.com,56462485,Sydney,2026-05-16
+CUST-00298,User 297,user297@example.com,8434657640,Sydney,2026-03-05
+CUST-00415,User 414,user414@example.com,8134650624,London,32-01-2025
+CUST-00151,User 150,user150@example.com,5707063459,New York,2026-03-14
+CUST-00984,User 983,user983@example.com,7034966095,Mumbai,2026-04-30
+CUST-00641,User 640,user640@example.com,2897392293,New York,2026-04-09
+CUST-00938,User 937,user937@example.com,2641053618,Singapore,2025-08-05
+CUST-00551,User 550,user550@example.com,0156528710,Singapore,2025-07-08
+CUST-00799,User 798,user798@example.com,1234567,Sydney,2025-11-30
+CUST-00489,User 488,user488@example.com,8609594794,London,2026-02-19
+CUST-00711,User 710,user710@example.com,9377957918,Sydney,2026-04-15
+CUST-00148,User 147,user147@example.com,9945634220,New York,2025-09-03
+CUST-00147,User 146,user146@example.com,2744197545,Mumbai,2026-04-11
+CUST-00854,User 853,user853@example.com,6285255559,New York,2026-01-20
+CUST-00940,User 939,user939@example.com,19901639,Mumbai,2025-07-31
+CUST-00747,User 746,user746@example.com,1931176839,London,2025-11-21
+CUST-00660,User 659,user659@example.com,7633141295,Singapore,2025-10-04
+CUST-00349,User 348,user348@example.com,5312543632,London,2026-04-14
+CUST-00464,User 463,user463@example.com,0451099230,Sydney,2026-05-10
+CUST-00326,User 325,user325@example.com,2951711162,London,32-01-2025
+CUST-00187,User 186,user186@example.com,0000000000,Mumbai,2025-12-14
+CUST-00124,User 123,user123@example.com,1459336004,Singapore,2025-12-07
+CUST-00862,User 861,user861@example.com,6931535904,Singapore,2026-05-31
+CUST-00609,User 608,user608@example.com,0609673015,London,2025-07-14
+CUST-00144,User 143,user143@example.com,4871666303,New York,2025-10-08
+CUST-00969,User 968,user968@example.com,6208862466,New York,2026-02-23
+CUST-00198,User 197,user197@example.com,8947549579,Singapore,2025-09-19
+CUST-00610,User 609,user609@example.com,7926801316,New York,2025-11-13
+CUST-00280,User 279,user279@example.com,6892480955,Mumbai,2025-10-28
+CUST-00294,User 293,user293@example.com,2378984937,Singapore,2025-09-08
+CUST-00401,User 400,user400@example.com,5281250643,Singapore,2025-10-31
+CUST-00123,User 122,user122@example.com,5583802618,Singapore,2025-07-05
+CUST-00184,User 183,user183@example.com,3350026491,London,2025-09-04
+CUST-00203,User 202,user202@example.com,6617026290,Sydney,2025-09-09
+CUST-00439,User 438,user438@example.com,71325081,Mumbai,2025-07-22
+CUST-00247,,user246@example.com,8083968048,London,2026-04-09
+CUST-00416,User 415,user415@example.com,3781664491,Sydney,2025-09-09
+CUST-00784,User 783,user783@example.com,7250945997,Singapore,2026-04-02
+CUST-00868,User 867,user867@example.com,39756640,Mumbai,2025-10-01
+CUST-00915,User 914,user914@example.com,37443611,Mumbai,2026-06-16
+CUST-00931,User 930,user930@example.com,0632697507,New York,2026-03-27
+CUST-00896,,user895@example.com,5954868884,New York,2025-09-27
+CUST-00130,User 129,user129@example.com,4458723482,Mumbai,2026-04-05
+CUST-00638,User 637,user637@example.com,60494186,New York,2025-10-03
+CUST-00403,User 402,user402@example.com,52175596,London,2025-11-10
+CUST-00895,User 894,user894@example.com,8714894392,New York,2026-02-04
+CUST-00778,User 777,user777@example.com,2666237421,Sydney,2025-09-08
+CUST-00736,User 735,user735@example.com,3192165984,Sydney,2025-10-26
+CUST-00922,User 921,user921@example.com,0266335759,Mumbai,2026-03-19
+CUST-00220,User 219,user219@example.com,8067509797,Sydney,2026-01-29
+CUST-00642,User 641,user@@domain.com,68268699,Sydney,2025-08-01
+CUST-00924,User 923,user923@example.com,19916721,Singapore,2025-09-30
+CUST-00760,User 759,user759@example.com,7497656191,Singapore,2026-03-21
+CUST-00815,User 814,user814@example.com,1057496844,London,2025-09-13
+CUST-00928,User 927,user927@example.com,2547018619,Sydney,2026-06-01
+CUST-00625,User 624,user624@example.com,2612920629,Singapore,2025-08-07
+CUST-00847,User 846,user846@example.com,4379510967,Mumbai,2026-01-07
+CUST-00768,User 767,user767@example.com,38344320,London,2025-11-12
+CUST-00387,User 386,user386@example.com,4480234997,Sydney,2025-07-10
+CUST-00983,User 982,user982@example.com,8543148573,New York,32-01-2025
+CUST-00510,User 509,user509@example.com,5714227466,Mumbai,2026-02-09
+CUST-00268,User 267,user267@example.com,08574390,Sydney,2026-05-24
+CUST-00828,User 827,user827@example.com,9989137806,New York,2025-10-03
+CUST-00442,User 441,user441@example.com,8106271818,Sydney,2026-03-17
+CUST-00497,User 496,user496@example.com,2678271718,Singapore,2025-07-05
+CUST-00113,User 112,user112@example.com,2051091958,London,2025-12-28
+CUST-00692,User 691,user691@example.com,87108534,New York,32-01-2025
+CUST-00233,User 232,user232@example.com,1424490121,Singapore,2026-02-05
+CUST-00878,User 877,user877@example.com,36631958,London,2026-01-11
+CUST-00608,User 607,user607@example.com,2234839335,Sydney,32-01-2025
+CUST-00672,User 671,user671@example.com,1444665065,London,2025-09-12
+CUST-00374,User 373,user373@example.com,6453863527,Singapore,2025-06-29
+CUST-00992,User 991,user991@example.com,66118989,Mumbai,2026-01-12
+CUST-00851,User 850,user@@domain.com,6333571664,London,2026-03-16
+CUST-00234,User 233,user233@example.com,9462052073,Singapore,2026-05-02
+CUST-00793,User 792,user792@example.com,4643490271,Mumbai,2026-06-02
+CUST-00677,User 676,user676@example.com,8548070361,Singapore,2026-01-24
+CUST-00318,User 317,user317@example.com,0206731174,London,2025-08-02
+CUST-00649,User 648,user648@example.com,4284265476,New York,2025-09-24
+CUST-00411,User 410,user410@example.com,0861785693,Singapore,2026-04-17
+CUST-00907,User 906,user906@example.com,5389306834,London,2025-12-14
+CUST-00710,User 709,user709@example.com,4377117999,Sydney,2026-04-10
+CUST-00359,User 358,user358@example.com,1681679756,New York,2025-07-25
+CUST-00259,User 258,user258@example.com,1896711631,Singapore,2025-06-20
+CUST-00745,User 744,user744@example.com,5405782629,New York,2025-09-15
+CUST-00628,User 627,user627@example.com,7740059974,Mumbai,2025-12-19
+CUST-00633,User 632,user632@example.com,0000000000,Singapore,2025-11-23
+CUST-00283,User 282,user282@example.com,3856139943,London,2025-09-29
+CUST-00377,User 376,user376@example.com,0892855256,London,2026-02-16
+CUST-00385,User 384,user384@example.com,0656551194,Mumbai,2026-02-19
+CUST-00225,User 224,user224@example.com,3294639878,Mumbai,2026-01-30
+CUST-00964,User 963,user963@example.com,4456021621,Sydney,2026-04-13
+CUST-00823,User 822,user822@example.com,6991260093,Singapore,2026-05-05
+CUST-00473,User 472,user472@example.com,4454794891,New York,2026-04-10
+CUST-00348,User 347,user347@example.com,2401270531,New York,2026-04-17
+CUST-00506,User 505,user505@example.com,1234567,Mumbai,2026-01-14
+CUST-00640,User 639,user639@example.com,1234567,London,2026-01-24
+CUST-00998,User 997,user997@example.com,25247111,London,2025-07-31
+CUST-00798,User 797,user797@example.com,2644320165,London,2025-07-24
+CUST-00937,User 936,user936@example.com,07771050,London,2025-08-25
+CUST-00914,User 913,user913@example.com,6988085408,Singapore,2025-09-02
+CUST-00620,User 619,user619@example.com,0772832543,Singapore,2026-02-19
+CUST-00864,User 863,user863@example.com,4715271970,London,2025-10-03
+CUST-00812,User 811,user811@example.com,00653115,London,2026-03-16
+CUST-00646,User 645,user645@example.com,6950863216,Singapore,2025-09-14
+CUST-00855,User 854,user854@example.com,4795992760,New York,2025-06-20
+CUST-00557,User 556,user556@example.com,1172247318,Mumbai,2025-12-21
+CUST-00968,User 967,user967@example.com,3076230944,London,2025-12-11
+CUST-00578,User 577,user577@example.com,7479150272,Mumbai,2025-12-06
+CUST-00796,User 795,user795@example.com,7193759106,Singapore,2026-06-09
+CUST-00086,User 85,user85@example.com,0376916027,Singapore,2026-06-17
+CUST-00243,User 242,user242@example.com,0575421325,Sydney,2025-06-20
+CUST-00699,User 698,user698@example.com,5812382116,London,2026-01-27
+CUST-00160,User 159,user159@example.com,0000000000,Sydney,2026-04-27
+CUST-00525,User 524,user524@example.com,9061453953,Singapore,2025-11-05
+CUST-00036,User 35,user35@example.com,0090786000,London,2026-02-14
+CUST-00541,User 540,user540@example.com,8379974951,New York,2026-06-15
+CUST-00171,User 170,user170@example.com,9130043022,Singapore,2025-06-24
+CUST-00655,User 654,user654@example.com,98139029,Singapore,2026-02-15
+CUST-00899,User 898,user898@example.com,8427257631,Mumbai,2026-02-22
+CUST-00866,User 865,user865@example.com,3594802438,Sydney,2026-01-24
+CUST-00856,User 855,user855@example.com,0208701194,Sydney,2025-09-09
+CUST-00953,User 952,user952@example.com,9287839858,New York,2025-09-27
+CUST-00734,User 733,user733@example.com,1819265833,Mumbai,2025-11-05
+CUST-00096,User 95,user95@example.com,2505325262,New York,2026-02-27
+CUST-00564,User 563,user563@example.com,6032772367,Singapore,2026-03-02
+CUST-00241,User 240,user240@example.com,4732214941,New York,2025-09-10
+CUST-00743,User 742,user742@example.com,12345,Sydney,2025-11-06
+CUST-00575,User 574,user574@example.com,37254561,Singapore,2026-03-03
+CUST-00691,User 690,user690@example.com,8205377594,Singapore,2025-12-02
+CUST-00461,User 460,user460@example.com,1255758132,New York,2025-08-26
+CUST-00554,User 553,user553@example.com,30342715,London,2025-06-30
+CUST-00887,User 886,user886@example.com,1532806433,London,32-01-2025
+CUST-00207,User 206,user206@example.com,68566868,Sydney,2025-09-01
+CUST-00393,User 392,user392@example.com,23842176,London,2026-04-10
+CUST-00795,User 794,user794@example.com,9290432923,London,2026-06-05
+CUST-00398,User 397,user397@example.com,7054400715,Mumbai,2025-11-22
+CUST-00767,User 766,user766@example.com,8847733293,Singapore,2026-01-30
+CUST-00884,User 883,user883@example.com,92381155,Sydney,2025-07-15
+CUST-00218,User 217,user217@example.com,03629827,New York,2025-10-19
+CUST-00005,User 4,user4@example.com,6602269040,Sydney,2026-02-22
+CUST-00769,User 768,user768@example.com,9000421610,Mumbai,2025-11-15
+CUST-00643,User 642,user642@example.com,4209304433,New York,2025-10-25
+CUST-00906,User 905,user905@example.com,7297117546,London,2025-10-27
+CUST-00613,User 612,user612@example.com,7288362863,New York,2026-05-27
+CUST-00739,User 738,user738@example.com,1855357231,Sydney,2026-01-15
+CUST-00547,User 546,user546@example.com,0000000000,Mumbai,2026-05-06
+CUST-00726,User 725,user725@example.com,28114657,Singapore,2025-10-04
+CUST-00684,User 683,user683@example.com,06044863,Mumbai,2026-01-16
+CUST-00099,User 98,user98@example.com,39951296,Sydney,2026-01-21
+CUST-00805,User 804,user804@example.com,8498603969,New York,2026-06-17
+CUST-00728,User 727,user727@example.com,2001275782,Sydney,2026-06-04
+CUST-00574,User 573,user573@example.com,4920460535,Mumbai,2026-04-05
+CUST-00407,User 406,user406@example.com,2078867304,Singapore,2025-06-27
+CUST-00503,User 502,user502@example.com,3895307471,Singapore,2026-03-24
+CUST-00048,User 47,user47@example.com,9703249556,New York,2026-02-12
+CUST-00033,User 32,user32@example.com,7924477282,London,2025-10-19
+CUST-00780,User 779,user779@example.com,4850081881,Singapore,2026-01-26
+CUST-00840,User 839,user839@example.com,7274896371,New York,2025-06-27
+CUST-00201,User 200,user200@example.com,8236213213,Sydney,2026-03-18
+CUST-00135,User 134,user134@example.com,7068362493,New York,2026-04-30
+CUST-00028,User 27,user27@example.com,80795510,London,2025-11-11
+CUST-00889,User 888,user888@example.com,7071452309,Mumbai,2025-11-08
+CUST-00231,User 230,user230@example.com,4389283615,London,2026-06-01
+CUST-00490,User 489,user489@example.com,1667687811,London,2026-05-02
+CUST-00773,User 772,user772@example.com,68589833,Sydney,2025-10-23
+CUST-00379,User 378,user378@example.com,9246858007,Mumbai,2025-10-15
+CUST-00289,User 288,user288@example.com,9999999999,London,2026-04-06
+CUST-00419,User 418,user418@example.com,0254889984,Sydney,2026-05-20
+CUST-00675,User 674,user@@domain.com,2105674220,Mumbai,2025-11-17
+CUST-00392,User 391,user391@example.com,8799976708,Singapore,2026-06-13
+CUST-00593,User 592,user592@example.com,2459896678,London,2025-07-15
+CUST-00499,User 498,user498@example.com,4968369207,Singapore,2026-01-25
+CUST-00139,User 138,user138@example.com,72967882,New York,2025-11-11
+CUST-00063,User 62,user62@example.com,4567694236,Singapore,2026-02-16
+CUST-00472,User 471,user471@example.com,3991166580,New York,2025-10-29
+CUST-00648,User 647,user647@example.com,4737248472,Singapore,2026-02-20
+CUST-00129,User 128,user128@example.com,6767760263,Singapore,2025-10-17
+CUST-00987,User 986,user986@example.com,9999999999,New York,2026-02-25
+CUST-00521,User 520,user520@example.com,5374336022,Mumbai,2026-03-01
+CUST-00839,User 838,user838@example.com,6672436961,Singapore,32-01-2025
+CUST-00973,User 972,user972@example.com,7202380332,Mumbai,2025-10-01
+CUST-00065,User 64,user64@example.com,5777607271,London,2025-11-28
+CUST-00813,User 812,user812@example.com,2892522981,New York,2026-03-29
+CUST-00015,User 14,user14@example.com,26132518,Mumbai,2026-01-29
+CUST-00157,User 156,user156@example.com,1234567,Singapore,2026-04-02
+CUST-00041,User 40,user40@example.com,12239255,Mumbai,2026-02-23
+CUST-00493,User 492,user492@example.com,7017634269,London,2025-10-26
+CUST-00380,User 379,user@@domain.com,8804598582,Mumbai,2025-07-15
+CUST-00188,User 187,user187@example.com,7677173587,Sydney,32-01-2025
+CUST-00764,User 763,user763@example.com,9999999999,Mumbai,2025-06-29
+CUST-00217,User 216,user@@domain.com,7808873374,London,2025-11-05
+CUST-00792,User 791,user791@example.com,21696206,New York,2026-03-26
+CUST-00053,User 52,user52@example.com,1549684462,London,2025-08-22
+CUST-00879,User 878,user878@example.com,3710380933,New York,2025-07-20
+CUST-00338,User 337,user337@example.com,24582656,Sydney,2025-10-02
+CUST-00749,User 748,user748@example.com,8576407566,New York,2025-10-16
+CUST-00720,User 719,user719@example.com,6856578001,Mumbai,2025-07-31
+CUST-00725,User 724,user724@example.com,39329045,Mumbai,2026-02-05
+CUST-00296,User 295,user295@example.com,92916111,Sydney,2025-08-07
+CUST-00702,User 701,user701@example.com,5868624031,New York,2026-06-04
+CUST-00252,User 251,user251@example.com,45025831,Sydney,2025-09-26
+CUST-00727,User 726,user726@example.com,9391681486,London,2026-04-28
+CUST-00462,User 461,user461@example.com,2898833813,Mumbai,2025-09-02
+CUST-00456,User 455,user455@example.com,8865665246,Sydney,2025-06-22
+CUST-00581,User 580,user580@example.com,8998856776,Mumbai,2026-06-01
+CUST-00816,,user815@example.com,2294938917,Sydney,2026-06-12
+CUST-00863,User 862,user862@example.com,4809619130,Mumbai,2026-03-28
+CUST-00270,User 269,user269@example.com,9999999999,New York,2026-05-18
+CUST-00202,User 201,user201@example.com,9834293353,London,2026-04-07
+CUST-00162,User 161,user161@example.com,6752043266,New York,2025-08-18
+CUST-00556,User 555,user555@example.com,1234567,New York,2025-09-22
+CUST-00730,User 729,user729@example.com,3194398293,Singapore,2026-01-16
+CUST-00402,User 401,user401@example.com,0000000000,London,2025-07-05
+CUST-00703,User 702,user702@example.com,4061181553,Mumbai,2025-09-08
+CUST-00477,User 476,user476@example.com,8421306008,Mumbai,2025-08-02
+CUST-00822,User 821,user821@example.com,47010817,Singapore,2025-11-04
+CUST-00772,User 771,user771@example.com,12345,Sydney,2026-05-18
+CUST-00106,User 105,user105@example.com,2828582567,New York,2025-10-20
+CUST-00566,User 565,user565@example.com,3935770907,Singapore,2025-10-23
+CUST-00390,,user389@example.com,86946018,New York,32-01-2025
+CUST-00002,User 1,user1@example.com,3755448136,Mumbai,2026-02-11
+CUST-00946,User 945,user945@example.com,37635820,Mumbai,2025-12-27
+CUST-00993,User 992,user992@example.com,3101870393,Singapore,2026-01-21
+CUST-00562,User 561,user561@example.com,7207976987,Singapore,2025-09-20
+CUST-00081,User 80,user80@example.com,55601474,Mumbai,2026-05-20
+CUST-00206,User 205,user205@example.com,1358481412,London,2025-07-07
+CUST-00035,User 34,user34@example.com,9793405806,Sydney,2026-05-24
+CUST-00776,User 775,user775@example.com,9968096726,Singapore,2025-12-24
+CUST-00509,User 508,user508@example.com,7226795858,London,2025-09-16
+CUST-00428,User 427,user427@example.com,6887016069,Sydney,2025-07-07
+CUST-00455,User 454,user454@example.com,7577338222,Mumbai,2025-08-13
+CUST-00367,User 366,user366@example.com,8873506143,Singapore,2026-04-14
+CUST-00092,User 91,user91@example.com,02638330,Mumbai,2025-07-30
+CUST-00340,User 339,user339@example.com,4125354433,New York,2025-12-05
+CUST-00898,User 897,user897@example.com,1972679439,Sydney,2025-10-23
+CUST-00565,User 564,user564@example.com,5009144341,London,32-01-2025
+CUST-00346,User 345,user345@example.com,8091368487,Mumbai,2026-03-14
+CUST-00777,User 776,user776@example.com,9800738110,London,2025-08-20
+CUST-00242,User 241,user241@example.com,3436897435,London,2025-07-10
+CUST-00014,User 13,user13@example.com,1234567,London,2026-04-11
+CUST-00316,User 315,user315@example.com,1234567,Mumbai,2025-12-13
+CUST-00601,User 600,user600@example.com,4359472803,Singapore,2025-11-25
+CUST-00388,User 387,user387@example.com,1809311802,Singapore,2026-03-03
+CUST-00274,User 273,user@@domain.com,1726098695,New York,2025-06-28
+CUST-00167,User 166,user166@example.com,2122525724,New York,2025-07-23
+CUST-00841,User 840,user840@example.com,2726240755,Singapore,2026-02-26
+CUST-00352,User 351,user351@example.com,0503817624,Sydney,2025-06-24
+CUST-00647,User 646,user646@example.com,3834181556,New York,2026-03-29
+CUST-00819,User 818,user818@example.com,5719402639,Sydney,2026-06-07
+CUST-00485,User 484,user484@example.com,7616715958,Singapore,2026-04-26
+CUST-00991,User 990,user990@example.com,5012912183,New York,2026-01-17
+CUST-00505,User 504,user504@example.com,4917937063,Mumbai,2026-03-29
+CUST-00832,User 831,user831@example.com,76298250,New York,2025-07-30
+CUST-00244,User 243,user243@example.com,73548867,Sydney,2025-08-04
+CUST-00567,User 566,user566@example.com,52954843,New York,2025-09-15
+CUST-00876,User 875,user875@example.com,3467029176,Mumbai,2025-07-04
+CUST-00563,User 562,user562@example.com,6619371757,London,2025-10-18
+CUST-00963,User 962,user962@example.com,55555273,Singapore,2025-07-08
+CUST-00687,User 686,user686@example.com,1948908729,Mumbai,2025-12-28
+CUST-00958,User 957,user957@example.com,5874299605,Mumbai,2026-01-18
+CUST-00190,User 189,user189@example.com,4335709498,Singapore,2025-08-12
+CUST-00783,User 782,user782@example.com,0438973125,New York,2026-02-03
+CUST-00700,User 699,user699@example.com,0817162399,New York,2025-10-02
+CUST-00476,User 475,user475@example.com,3772717923,London,2025-10-21
+CUST-00682,User 681,user@@domain.com,0848087234,Singapore,2026-03-09
+CUST-00511,User 510,user510@example.com,94093343,London,2025-10-24
+CUST-00059,User 58,user58@example.com,0715609527,Singapore,2025-09-15
+CUST-00475,User 474,user474@example.com,6706565776,Singapore,2025-06-22
+CUST-00561,User 560,user560@example.com,8428481461,New York,2025-12-23
+CUST-00857,User 856,user856@example.com,0801774539,Singapore,2025-09-04
+CUST-00748,User 747,user747@example.com,2653306602,Singapore,2026-03-09
+CUST-00253,User 252,user252@example.com,3731018824,Mumbai,2025-10-31
+CUST-00022,User 21,user21@example.com,8598521181,New York,2025-08-31
+CUST-00314,User 313,user313@example.com,66114949,Singapore,2025-10-25
+CUST-00460,User 459,user459@example.com,8428635935,New York,2026-02-14
+CUST-00161,User 160,user160@example.com,49288937,London,2026-04-15
+CUST-00277,User 276,user276@example.com,84701180,Sydney,2026-04-09
+CUST-00956,,user955@example.com,9695969705,London,2026-05-11
+CUST-00192,User 191,user191@example.com,6380274547,London,2026-02-10
+CUST-00386,User 385,user385@example.com,0967765546,London,2026-05-12
+CUST-00806,User 805,user805@example.com,8374496154,New York,2025-07-03
+CUST-00414,User 413,user413@example.com,1813927212,Mumbai,2026-06-09
+CUST-00492,User 491,user491@example.com,0824742137,London,2025-08-02
+CUST-00344,User 343,user343@example.com,4251675841,Mumbai,2025-12-12
+CUST-00770,User 769,user769@example.com,9723454375,Singapore,2025-11-05
+CUST-00309,User 308,user308@example.com,9969632279,Mumbai,2025-11-20
+CUST-00662,User 661,user661@example.com,1153319516,Sydney,2026-04-29
+CUST-00131,User 130,user130@example.com,3731210233,Mumbai,2025-11-21
+CUST-00664,User 663,user663@example.com,1234567,Mumbai,2026-06-16
+CUST-00872,User 871,user871@example.com,7152697152,New York,2026-05-30
+CUST-00100,User 99,user@@domain.com,3861452578,London,2025-09-14
+CUST-00373,User 372,user372@example.com,9457590485,Singapore,2025-09-15
+CUST-00088,User 87,user87@example.com,5617421851,New York,2025-07-15
+CUST-00459,User 458,user458@example.com,1742757873,London,2026-01-21
+CUST-00331,User 330,user330@example.com,1765874268,Singapore,2026-01-10
+CUST-00215,User 214,user214@example.com,0014482014,New York,2026-04-24
+CUST-00467,User 466,user466@example.com,1234567,Sydney,2026-02-23
+CUST-00122,User 121,user121@example.com,1322079564,Sydney,2025-08-19
+CUST-00615,User 614,user614@example.com,0866400774,Mumbai,2025-12-04
+CUST-00021,User 20,user20@example.com,8914164831,Mumbai,2026-05-30
+CUST-00701,User 700,user700@example.com,36385884,Mumbai,2025-12-20
+CUST-00072,User 71,user71@example.com,73451498,New York,2026-04-18
+CUST-00107,User 106,user106@example.com,71099969,Sydney,2025-06-21
+CUST-00271,User 270,user@@domain.com,07020406,London,2025-07-27
+CUST-00861,User 860,user860@example.com,73737916,London,2025-07-06
+CUST-00436,User 435,user435@example.com,66460342,Sydney,2025-06-28
+CUST-00103,User 102,user102@example.com,1775874777,London,2026-05-08

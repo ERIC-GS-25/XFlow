@@ -1,0 +1,32 @@
+{
+    "schema": "employee",
+    "extension": "xlsx",
+    "detected_schema": "employee",
+    "confidence": 100,
+    "metrics": {
+        "Total Records": 1010,
+        "Valid Records": 904,
+        "Invalid Records": 106,
+        "Warnings Only Records": 0,
+        "Validation Events": 189,
+        "Data Quality Score": 89
+    },
+    "error_summary": {
+        "CRITICAL: emp_id - Duplicate Value": 20,
+        "CRITICAL: first_name - Duplicate Value": 20,
+        "CRITICAL: last_name - Duplicate Value": 20,
+        "CRITICAL: email - Missing Value": 20,
+        "CRITICAL: email - Duplicate Value": 58,
+        "CRITICAL: salary - Duplicate Value": 20,
+        "ERROR: join_date - Invalid Date": 31
+    },
+    "roles": {
+        "emp_id": "UNIQUE_KEY",
+        "first_name": "UNIQUE_KEY",
+        "last_name": "UNIQUE_KEY",
+        "email": "UNIQUE_KEY",
+        "department": "GENERIC",
+        "salary": "UNIQUE_KEY",
+        "join_date": "DATE"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "schema": "customer",
+    "extension": "csv",
+    "detected_schema": "customer",
+    "confidence": 100,
+    "metrics": {
+        "Total Records": 1010,
+        "Valid Records": 655,
+        "Invalid Records": 355,
+        "Warnings Only Records": 0,
+        "Validation Events": 428,
+        "Data Quality Score": 64
+    },
+    "error_summary": {
+        "CRITICAL: customer_id - Duplicate Value": 20,
+        "CRITICAL: full_name - Missing Value": 20,
+        "CRITICAL: full_name - Duplicate Value": 20,
+        "CRITICAL: email - Duplicate Value": 60,
+        "ERROR: phone - Invalid Phone Length": 228,
+        "ERROR: phone - Placeholder Phone": 49,
+        "ERROR: signup_date - Invalid Date": 31
+    },
+    "roles": {
+        "customer_id": "UNIQUE_KEY",
+        "full_name": "UNIQUE_KEY",
+        "email": "UNIQUE_KEY",
+        "phone": "PHONE",
+        "city": "LOCATION",
+        "signup_date": "DATE"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "schema": "transaction",
+    "extension": "csv",
+    "detected_schema": "transaction",
+    "confidence": 100,
+    "metrics": {
+        "Total Records": 1010,
+        "Valid Records": 875,
+        "Invalid Records": 135,
+        "Warnings Only Records": 32,
+        "Validation Events": 197,
+        "Data Quality Score": 86
+    },
+    "error_summary": {
+        "CRITICAL: order_id - Duplicate Value": 20,
+        "CRITICAL: amount - Duplicate Value": 24,
+        "ERROR: phone_number - Invalid Phone Length": 34,
+        "ERROR: phone_number - Placeholder Phone": 49,
+        "WARNING: phone_number - Missing Phone": 20,
+        "ERROR: transaction_date - Invalid Date": 30,
+        "WARNING: country_code - Missing Value": 20
+    },
+    "roles": {
+        "order_id": "UNIQUE_KEY",
+        "product_id": "REFERENCE_KEY",
+        "amount": "UNIQUE_KEY",
+        "payment_mode": "GENERIC",
+        "phone_number": "PHONE",
+        "country_code": "LOCATION",
+        "transaction_date": "DATE"
+    }
+}

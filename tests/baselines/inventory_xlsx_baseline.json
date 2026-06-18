@@ -1,0 +1,27 @@
+{
+    "schema": "inventory",
+    "extension": "xlsx",
+    "detected_schema": "inventory",
+    "confidence": 100,
+    "metrics": {
+        "Total Records": 1010,
+        "Valid Records": 960,
+        "Invalid Records": 50,
+        "Warnings Only Records": 19,
+        "Validation Events": 90,
+        "Data Quality Score": 95
+    },
+    "error_summary": {
+        "CRITICAL: item_id - Duplicate Value": 20,
+        "CRITICAL: item_name - Duplicate Value": 20,
+        "ERROR: restock_date - Invalid Date": 30,
+        "WARNING: warehouse - Missing Value": 20
+    },
+    "roles": {
+        "item_id": "UNIQUE_KEY",
+        "item_name": "UNIQUE_KEY",
+        "stock": "GENERIC",
+        "warehouse": "GENERIC",
+        "restock_date": "DATE"
+    }
+}

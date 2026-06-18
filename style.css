@@ -1,0 +1,231 @@
+/* Import modern font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Global Styles */
+.stApp {
+    background-color: #0d0f12; /* Very dark blue-gray */
+    color: #e2e8f0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hide Streamlit elements */
+#MainMenu {visibility: hidden;}
+header {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Base Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    color: #f8fafc;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(30, 34, 45, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    margin-bottom: 24px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Hero Section */
+.hero-container {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(13, 15, 18, 1) 0%, rgba(20, 24, 33, 1) 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: -60px; /* Offset the hidden header */
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hero gradient orb effect */
+.hero-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ffffff 0%, #a5b4fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+    letter-spacing: -0.03em;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: #94a3b8;
+    margin-bottom: 24px;
+    font-weight: 400;
+}
+
+/* Security Banner */
+.security-banner {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    color: #10b981;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* KPI Metrics Styling (Streamlit Overrides) */
+div[data-testid="stMetricValue"] {
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    color: #f8fafc !important;
+    letter-spacing: -0.03em;
+}
+
+div[data-testid="stMetricLabel"] {
+    font-size: 0.875rem !important;
+    color: #94a3b8 !important;
+    font-weight: 500 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+.stButton > button:hover {
+    background-color: #4f46e5;
+    box-shadow: 0 6px 16px rgba(99, 102, 241, 0.3);
+    transform: translateY(-1px);
+    color: white;
+}
+
+.stButton > button:active {
+    transform: translateY(0);
+}
+
+/* Secondary Button (Download, Sample Data) */
+.secondary-btn > .stButton > button {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e2e8f0;
+    box-shadow: none;
+}
+
+.secondary-btn > .stButton > button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* Sidebar Override */
+section[data-testid="stSidebar"] {
+    background-color: #11141a;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #f8fafc;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Dataframe and Tables */
+.stDataFrame {
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+/* File Uploader Override */
+.stFileUploader > div > div {
+    background: rgba(30, 34, 45, 0.6) !important;
+    border: 2px dashed rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    transition: all 0.2s ease !important;
+}
+
+.stFileUploader > div > div:hover {
+    border: 2px dashed rgba(99, 102, 241, 0.5) !important;
+    background: rgba(99, 102, 241, 0.05) !important;
+}
+
+/* Tabs Override */
+.stTabs [data-baseweb="tab-list"] {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    gap: 24px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 48px;
+    white-space: pre-wrap;
+    background-color: transparent;
+    border-radius: 0;
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #f8fafc !important;
+    border-bottom-color: #6366f1 !important;
+}
+
+/* Custom Alert/Status boxes */
+.status-box {
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    border-left: 4px solid;
+}
+.status-success {
+    background: rgba(16, 185, 129, 0.05);
+    border-left-color: #10b981;
+    color: #a7f3d0;
+}
+.status-error {
+    background: rgba(239, 68, 68, 0.05);
+    border-left-color: #ef4444;
+    color: #fecaca;
+}
+.status-warning {
+    background: rgba(245, 158, 11, 0.05);
+    border-left-color: #f59e0b;
+    color: #fde68a;
+}
